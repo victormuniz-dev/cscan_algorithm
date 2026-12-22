@@ -2,6 +2,8 @@
 
 Simulação em Python do algoritmo de escalonamento de disco C-SCAN, com suporte a requisições concorrentes.
 
+![repo image](image_repo.jpeg)
+
 ## O que é o C-SCAN?
 
 No C-SCAN (*Circular SCAN*), a cabeça do disco atende as requisições em **um único sentido**, da menor para a maior trilha. Ao chegar ao fim, ela volta ao início e começa uma nova varredura, sem atender nada no retorno.
